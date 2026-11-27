@@ -41,11 +41,11 @@ for (const appId of appDirectories) {
     assert.equal(hookSyntax.status, 0, hookSyntax.stderr || `${appId} pre-start hook syntax check failed`);
   }
   if (appId === 'jlmrt-pebble-proxy') {
-    assert.match(manifest, /^version:\s*["']0\.1\.0-test\.16["']$/m);
+    assert.match(manifest, /^version:\s*["']0\.1\.0-test\.17["']$/m);
     assert.match(manifest, /^icon:\s*https:\/\/raw\.githubusercontent\.com\/jlmrt\/umbrel-community-app-store\/main\/jlmrt-pebble-proxy\/icon\.svg$/m);
     assert.match(manifest, /^repo:\s*https:\/\/github\.com\/jlmrt\/umbrel-community-app-store$/m);
-    assert.match(compose, /ghcr\.io\/jlmrt\/pebble\-proxy:0\.1\.0\-test\.16@sha256:e8bf23583987c359a3a8810e58d313242da1f82c8e27afbe3982f1556a6345f1/);
-    assert.match(compose, /ghcr\.io\/jlmrt\/pebble\-proxy\-needle:0\.1\.0\-test\.16@sha256:bc81e3126db3a1f589290ccfb621d845c108fba2d06ecbd9440b186d5fac9da7/);
+    assert.match(compose, /ghcr\.io\/jlmrt\/pebble\-proxy:0\.1\.0\-test\.17@sha256:9c8121e104f7e68929086a2db6720c02fea1dafc29ff00dc6079f2a37e43b9f4/);
+    assert.match(compose, /ghcr\.io\/jlmrt\/pebble\-proxy\-needle:0\.1\.0\-test\.17@sha256:451514076de37094fe5bd29396e14206ac6585101a366904808fabb0a471ac47/);
     assert.match(compose, /PUBLIC_BASE_URL:\s*\$\{PEBBLE_PROXY_PUBLIC_BASE_URL:-\}/);
     assert.match(compose, /ALLOWED_PUBLIC_HOSTS:\s*\$\{PEBBLE_PROXY_ALLOWED_HOSTS:-\}/);
     assert.match(compose, /APP_HOST:\s*\$\{APP_ID:-pebble-proxy\}_admin_1/);

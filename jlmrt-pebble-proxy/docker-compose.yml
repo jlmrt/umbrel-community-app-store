@@ -10,7 +10,7 @@ services:
       - admin_internal
 
   admin:
-    image: ghcr.io/jlmrt/pebble-proxy:0.1.0-test.16@sha256:e8bf23583987c359a3a8810e58d313242da1f82c8e27afbe3982f1556a6345f1
+    image: ghcr.io/jlmrt/pebble-proxy:0.1.0-test.17@sha256:9c8121e104f7e68929086a2db6720c02fea1dafc29ff00dc6079f2a37e43b9f4
     user: "1000:1000"
     restart: on-failure
     init: true
@@ -45,7 +45,7 @@ services:
       start_period: 10s
 
   api:
-    image: ghcr.io/jlmrt/pebble-proxy:0.1.0-test.16@sha256:e8bf23583987c359a3a8810e58d313242da1f82c8e27afbe3982f1556a6345f1
+    image: ghcr.io/jlmrt/pebble-proxy:0.1.0-test.17@sha256:9c8121e104f7e68929086a2db6720c02fea1dafc29ff00dc6079f2a37e43b9f4
     user: "1000:1000"
     restart: on-failure
     init: true
@@ -83,7 +83,7 @@ services:
       start_period: 10s
 
   needle:
-    image: ghcr.io/jlmrt/pebble-proxy-needle:0.1.0-test.16@sha256:bc81e3126db3a1f589290ccfb621d845c108fba2d06ecbd9440b186d5fac9da7
+    image: ghcr.io/jlmrt/pebble-proxy-needle:0.1.0-test.17@sha256:451514076de37094fe5bd29396e14206ac6585101a366904808fabb0a471ac47
     user: "1000:1000"
     restart: on-failure
     init: true

@@ -2,7 +2,7 @@ manifestVersion: 1
 id: jlmrt-pebble-proxy
 category: automation
 name: Pebble Proxy
-version: "0.1.0-test.16"
+version: "0.1.0-test.17"
 tagline: A private voice and AI gateway for Pebble apps
 icon: https://raw.githubusercontent.com/jlmrt/umbrel-community-app-store/main/jlmrt-pebble-proxy/icon.svg
 description: >-
@@ -23,7 +23,7 @@ defaultPassword: ""
 submitter: Pebble Proxy Community
 submission: https://github.com/jlmrt/umbrel-community-app-store
 releaseNotes: >-
-  Hardens admin access, private storage, and background processing. Bounds AI streaming
-  and speech-router resource use, updates container runtimes, and improves speech testing
-  and recording management. Experimental pre-release; end-to-end Umbrel verification
-  remains incomplete.
+  Rechecks device authorization after uploads, prevents silent reuse of stored credentials
+  when backend destinations change, validates admin request origins, and rejects embedded
+  NUL transcripts. Bounds speech-engine downloads. Experimental pre-release; end-to-end
+  Umbrel verification remains incomplete.
